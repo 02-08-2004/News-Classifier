@@ -1,0 +1,519 @@
+[
+  {
+    "timestamp": "2025-12-03T19:12:43",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "Taylor Swift's concert broke attendance records worldwide.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "The Oscars ceremony featured surprise wins and emotional speeches.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Netflix announced a new original series with A-list actors.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Music festival lineup revealed with major headliners.",
+        "raw_label": "ARTS",
+        "main_category": "Entertainment"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:26:03",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "The President announced new environmental regulations today.",
+        "raw_label": "WORLD NEWS",
+        "main_category": "World News"
+      },
+      {
+        "sentence": "Congress is debating the new healthcare bill.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Local elections saw record voter turnout across the country.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "The Supreme Court will hear a landmark case next month.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:26:51",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "Taylor Swift's concert broke attendance records worldwide.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "The Oscars ceremony featured surprise wins and emotional speeches.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Netflix announced a new original series with A-list actors.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Music festival lineup revealed with major headliners.",
+        "raw_label": "ARTS",
+        "main_category": "Entertainment"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:30:17",
+    "total_sentences": 5,
+    "items": [
+      {
+        "sentence": "Global summit reaches agreement on new trade policies to boost international cooperation.",
+        "raw_label": "WORLDPOST",
+        "main_category": "World News"
+      },
+      {
+        "sentence": "Major airline unveils plans for eco‑friendly fleet powered by sustainable aviation fuel.",
+        "raw_label": "ENVIRONMENT",
+        "main_category": "Others"
+      },
+      {
+        "sentence": "Underdog club secures historic victory in continental football tournament final.",
+        "raw_label": "SPORTS",
+        "main_category": "Sports"
+      },
+      {
+        "sentence": "Research highlights positive effects of meditation on mental health and productivity.",
+        "raw_label": "HEALTHY LIVING",
+        "main_category": "Others"
+      },
+      {
+        "sentence": "Award‑winning director confirms upcoming film will be their last before retirement",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:37:14",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "The President announced new environmental regulations today.",
+        "raw_label": "WORLD NEWS",
+        "main_category": "World News"
+      },
+      {
+        "sentence": "Congress is debating the new healthcare bill.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Local elections saw record voter turnout across the country.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "The Supreme Court will hear a landmark case next month.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:37:29",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "Taylor Swift's concert broke attendance records worldwide.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "The Oscars ceremony featured surprise wins and emotional speeches.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Netflix announced a new original series with A-list actors.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Music festival lineup revealed with major headliners.",
+        "raw_label": "ARTS",
+        "main_category": "Entertainment"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:47:11",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "The President announced new environmental regulations today.",
+        "raw_label": "WORLD NEWS",
+        "main_category": "World News"
+      },
+      {
+        "sentence": "Congress is debating the new healthcare bill.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Local elections saw record voter turnout across the country.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "The Supreme Court will hear a landmark case next month.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:47:47",
+    "total_sentences": 5,
+    "items": [
+      {
+        "sentence": "Congress passes new climate legislation with bipartisan support.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Tech company announces breakthrough in battery technology.",
+        "raw_label": "TECH",
+        "main_category": "Science/Tech"
+      },
+      {
+        "sentence": "National team wins championship in thrilling final match.",
+        "raw_label": "SPORTS",
+        "main_category": "Sports"
+      },
+      {
+        "sentence": "Study reveals benefits of plant-based diet.",
+        "raw_label": "WELLNESS",
+        "main_category": "Others"
+      },
+      {
+        "sentence": "Celebrity announces retirement from acting career.",
+        "raw_label": "FIFTY",
+        "main_category": "Others"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:48:36",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "Taylor Swift's concert broke attendance records worldwide.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "The Oscars ceremony featured surprise wins and emotional speeches.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Netflix announced a new original series with A-list actors.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Music festival lineup revealed with major headliners.",
+        "raw_label": "ARTS",
+        "main_category": "Entertainment"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:51:11",
+    "total_sentences": 5,
+    "items": [
+      {
+        "sentence": "Congress passes new climate legislation with bipartisan support.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Tech company announces breakthrough in battery technology.",
+        "raw_label": "TECH",
+        "main_category": "Science/Tech"
+      },
+      {
+        "sentence": "National team wins championship in thrilling final match.",
+        "raw_label": "SPORTS",
+        "main_category": "Sports"
+      },
+      {
+        "sentence": "Study reveals benefits of plant-based diet.",
+        "raw_label": "WELLNESS",
+        "main_category": "Others"
+      },
+      {
+        "sentence": "Celebrity announces retirement from acting career.",
+        "raw_label": "FIFTY",
+        "main_category": "Others"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:55:06",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "The President announced new environmental regulations today.",
+        "raw_label": "WORLD NEWS",
+        "main_category": "World News"
+      },
+      {
+        "sentence": "Congress is debating the new healthcare bill.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Local elections saw record voter turnout across the country.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "The Supreme Court will hear a landmark case next month.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T19:55:24",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "Taylor Swift's concert broke attendance records worldwide.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "The Oscars ceremony featured surprise wins and emotional speeches.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Netflix announced a new original series with A-list actors.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Music festival lineup revealed with major headliners.",
+        "raw_label": "ARTS",
+        "main_category": "Entertainment"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-12-03T20:08:30",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "Taylor Swift's concert broke attendance records worldwide.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "The Oscars ceremony featured surprise wins and emotional speeches.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Netflix announced a new original series with A-list actors.",
+        "raw_label": "ENTERTAINMENT",
+        "main_category": "Entertainment"
+      },
+      {
+        "sentence": "Music festival lineup revealed with major headliners.",
+        "raw_label": "ARTS",
+        "main_category": "Entertainment"
+      }
+    ],
+    "category_counts": {
+      "Politics": 0,
+      "Entertainment": 4,
+      "World News": 0,
+      "Business": 0,
+      "Science/Tech": 0,
+      "Sports": 0,
+      "Others": 0
+    }
+  },
+  {
+    "timestamp": "2025-12-03T20:08:49",
+    "total_sentences": 5,
+    "items": [
+      {
+        "sentence": "Congress passes new climate legislation with bipartisan support.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Tech company announces breakthrough in battery technology.",
+        "raw_label": "TECH",
+        "main_category": "Science/Tech"
+      },
+      {
+        "sentence": "National team wins championship in thrilling final match.",
+        "raw_label": "SPORTS",
+        "main_category": "Sports"
+      },
+      {
+        "sentence": "Study reveals benefits of plant-based diet.",
+        "raw_label": "WELLNESS",
+        "main_category": "Others"
+      },
+      {
+        "sentence": "Celebrity announces retirement from acting career.",
+        "raw_label": "FIFTY",
+        "main_category": "Others"
+      }
+    ],
+    "category_counts": {
+      "Politics": 1,
+      "Entertainment": 0,
+      "World News": 0,
+      "Business": 0,
+      "Science/Tech": 1,
+      "Sports": 1,
+      "Others": 2
+    }
+  },
+  {
+    "timestamp": "2025-12-03T20:10:08",
+    "total_sentences": 5,
+    "items": [
+      {
+        "sentence": "Congress passes new climate legislation with bipartisan support.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Tech company announces breakthrough in battery technology.",
+        "raw_label": "TECH",
+        "main_category": "Science/Tech"
+      },
+      {
+        "sentence": "National team wins championship in thrilling final match.",
+        "raw_label": "SPORTS",
+        "main_category": "Sports"
+      },
+      {
+        "sentence": "Study reveals benefits of plant-based diet.",
+        "raw_label": "WELLNESS",
+        "main_category": "Others"
+      },
+      {
+        "sentence": "Celebrity announces retirement from acting career.",
+        "raw_label": "FIFTY",
+        "main_category": "Others"
+      }
+    ],
+    "category_counts": {
+      "Politics": 1,
+      "Entertainment": 0,
+      "World News": 0,
+      "Business": 0,
+      "Science/Tech": 1,
+      "Sports": 1,
+      "Others": 2
+    }
+  },
+  {
+    "timestamp": "2025-12-03T20:20:26",
+    "total_sentences": 5,
+    "items": [
+      {
+        "sentence": "Congress passes new climate legislation with bipartisan support.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Tech company announces breakthrough in battery technology.",
+        "raw_label": "TECH",
+        "main_category": "Science/Tech"
+      },
+      {
+        "sentence": "National team wins championship in thrilling final match.",
+        "raw_label": "SPORTS",
+        "main_category": "Sports"
+      },
+      {
+        "sentence": "Study reveals benefits of plant-based diet.",
+        "raw_label": "WELLNESS",
+        "main_category": "Others"
+      },
+      {
+        "sentence": "Celebrity announces retirement from acting career.",
+        "raw_label": "FIFTY",
+        "main_category": "Others"
+      }
+    ],
+    "category_counts": {
+      "Politics": 1,
+      "Entertainment": 0,
+      "World News": 0,
+      "Business": 0,
+      "Science/Tech": 1,
+      "Sports": 1,
+      "Others": 2
+    }
+  },
+  {
+    "timestamp": "2025-12-03T20:20:37",
+    "total_sentences": 4,
+    "items": [
+      {
+        "sentence": "The President announced new environmental regulations today.",
+        "raw_label": "WORLD NEWS",
+        "main_category": "World News"
+      },
+      {
+        "sentence": "Congress is debating the new healthcare bill.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "Local elections saw record voter turnout across the country.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      },
+      {
+        "sentence": "The Supreme Court will hear a landmark case next month.",
+        "raw_label": "POLITICS",
+        "main_category": "Politics"
+      }
+    ],
+    "category_counts": {
+      "Politics": 3,
+      "Entertainment": 0,
+      "World News": 1,
+      "Business": 0,
+      "Science/Tech": 0,
+      "Sports": 0,
+      "Others": 0
+    }
+  }
+]

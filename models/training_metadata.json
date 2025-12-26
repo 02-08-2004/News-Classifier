@@ -1,0 +1,18 @@
+{
+  "model_version": "v2.0",
+  "training_date": "2025-12-04T09:34:17.307064",
+  "dataset_size": 209527,
+  "num_classes": 42,
+  "accuracy": 0.5382284159786188,
+  "target_categories": [
+    "Politics",
+    "Entertainment",
+    "World News",
+    "Business",
+    "Science/Tech",
+    "Sports",
+    "Others"
+  ],
+  "model_type": "TF-IDF + LinearSVC",
+  "features": "ngram_range=(1,2), max_features=10000"
+}

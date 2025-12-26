@@ -1,0 +1,26 @@
+{
+  "total_requests": 2,
+  "total_sentences": 8,
+  "per_category": {
+    "Politics": 3,
+    "Entertainment": 4,
+    "World News": 1,
+    "Business": 0,
+    "Science/Tech": 0,
+    "Sports": 0,
+    "Others": 0
+  },
+  "last_run": {
+    "sentences": 4,
+    "per_category": {
+      "Politics": 0,
+      "Entertainment": 4,
+      "World News": 0,
+      "Business": 0,
+      "Science/Tech": 0,
+      "Sports": 0,
+      "Others": 0
+    },
+    "timestamp": "2025-12-03T18:57:00.103144"
+  }
+}
